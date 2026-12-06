@@ -1,34 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/sean9061">
-    <img 
-      src="./profile/stats.svg"
-      height="170"
-      alt="GitHub Stats"
-    />
-  </a>
-  <a href="https://github.com/sean9061">
-    <img 
-      src="./profile/top-langs.svg"
-      height="170"
-      alt="Top Languages"
-    />
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/layers-dark.svg">
+  <img src="./profile/layers-light.svg" width="100%" alt="One year of contributions drawn six ways and stacked as layers: heatmap, calendar grid, pillars, dots, terrain and weekly flow">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+  <img src="./profile/stats-light.svg" width="100%" alt="Contribution stats: total, active days, current streak, best day, best week and busiest weekday">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg">
+  <img src="./profile/stack-light.svg" width="100%" alt="Tech stack: Python, Go, TypeScript, JavaScript, C, C++, C#, React, Next.js, Docker, AWS, GCP, Arduino, Unity and more">
+</picture>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img 
-      src="https://skillicons.dev/icons?i=python,go,ts,react,docker,arduino,unity,ubuntu,postgres&theme=dark" 
-      alt="My Skills"
-    />
-  </a>
-</p>
+<a href="https://s3an.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-portfolio-dark.svg"><img src="./profile/link-portfolio-light.svg" alt="Portfolio: s3an.dev"></picture></a>&nbsp;
+<a href="https://x.com/sean_9061"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-x-dark.svg"><img src="./profile/link-x-light.svg" alt="X: @sean_9061"></picture></a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sean9061&color=43c6ac&style=flat-square" alt="Profile views" />
-  <a href="https://x.com/sean_9061">
-    <img src="https://img.shields.io/badge/SEAN_9061-000000?style=flat-square&logo=X&logoColor=white" alt="X (Twitter)" />
-  </a>
-</p>
+</div>
